@@ -1,5 +1,5 @@
 1. [项目基本配置和使用相关技术栈文档](https://github.com/A284600326/Flkjerp/wiki/项目基本配置和使用相关技术栈文档)
-2. 如何使用Flkjerp后端在30秒内开发出增删改接口
+2. [CRUD](https://github.com/A284600326/Flkjerp/wiki/CRUD)
 3. Flkjerp增删改查示例
 4. Spring Boot 2.x区别总结
 5. Spring Boot 2.x整合Quartz
